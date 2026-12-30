@@ -1,0 +1,11 @@
+Campus1	10	5
+M	2	Mee Goreng	Food	450
+M	5	Mee Goreng Basah	Food	6790
+M	6	Air Mangga	Food	350
+M	7	Air Matcha	Drink	350
+M	8	Air Matcha GUla	Drink	350
+M	9	Maggie Pedas	Food	6650
+P	4	Kamarudin	9	Maggie Pedas	6650	1
+D	1	Alif	2	Mee Goreng	450	1
+D	2	Saya	1	Teh Ais	200	2
+D	3	Kamar	6	Air Mangga	350	3
